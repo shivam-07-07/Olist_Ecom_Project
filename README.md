@@ -71,8 +71,8 @@ This project analyzes the **Olist E-commerce dataset** (Brazilian marketplace) t
 ---
 
 ## 👨‍💻 Author
-**Kunal Baghel**
+**Shivam Kumar**
 
-*Associate Data Scientist / ML Engineer*
+*Passionate about transforming raw data into actionable business insights through analytics, visualization, and business intelligence.*
 
-[LinkedIn](https://linkedin.com/in/kunalbaghelz) | [GitHub](http://github.com/kunalbaghelkb) | [Portfolio](https://kunalbaghel.vercel.app)
+[LinkedIn](www.linkedin.com/in/shivam-kumar-684919296) | [GitHub](https://github.com/shivam-07-07)
