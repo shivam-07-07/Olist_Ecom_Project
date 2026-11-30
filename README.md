@@ -38,7 +38,7 @@ This project analyzes the **Olist E-commerce dataset** (Brazilian marketplace) t
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/kunalbaghelkb/Olist_Ecommerce_Project.git
+    git clone https://github.com/shivam-07-07/Olist_Ecom_Project
 
 2. Download the dataset from Kaggle:  
    https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce  
